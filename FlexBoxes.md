@@ -10,15 +10,12 @@ Direction and justification, and sometimes align-content all matter.
 
 Display flex with a flex direction wrap - stuff will flow from left to right until it has no more space to flow. Justify-content works well with flex.
 
-`display:flex;
+`display:flex;`
+`flex-wrap: wrap;`
+`flex-direction: column;`
+`justify-content: left;`
+`height: 900px <---- lets it flow in columns`
 
-flex-wrap: wrap;
 
-flex-direction: column;
-
-justify-content: left;
-
-height: 900px <---- lets it flow in columns
-`
 ## For freshening up on FlexBox: 
 https://flexboxfroggy.com/
