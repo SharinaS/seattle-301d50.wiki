@@ -1,7 +1,7 @@
 Accessed from: https://cdnjs.com/libraries/handlebars.js/... use this min one: 
 https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.1.2/handlebars.min.js
 
-## Location:
+## In the HTML file:
 (jquery script goes here)
 `<script src= https://cdnjs.com/libraries/handlebars.js/></script>`
 (other scripts go here)
