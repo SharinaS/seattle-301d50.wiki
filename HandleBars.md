@@ -43,7 +43,7 @@ Put the handlebar HTML code in the <head>.
 3. Compile the html with Handlebars.compile
 4. Append the compiled function so it shows up in the DOM
 
-#Steps in JS file:
+# Steps in JS file:
 1. Get the html
 2. Make a function to actually build copies
 3. Get some data
