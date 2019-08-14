@@ -1,4 +1,6 @@
-Flex Boxes are designed to be shorthand to do the calculations for everything to be evenly spaced. 
+Flex Boxes are designed to be shorthand to do the calculations for everything to be evenly spaced. It is the best for centering text on a modern web app. 
+
+Flex treats all text as a node. A p tag is treated as though it has a div around it, for example. 
 
 It should be thought of like floats in that it flows left to right. 
 
