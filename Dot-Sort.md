@@ -3,7 +3,9 @@ dot sort is a built in method, so it uses the most efficient way possible to sor
 
 ## Numbers
 `let arr = [89, 23, 1423, -42, 42]`
+
 `arr.sort((a, b) => a - b);`
+
 `// [-42, 23, 42, 89,1423] `
 
 ## Words
