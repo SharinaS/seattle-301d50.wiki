@@ -1,3 +1,5 @@
+Handlebars is not HTML, though it looks like HTML! 
+
 Accessed from: https://cdnjs.com/libraries/handlebars.js/... use this min one: 
 https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.1.2/handlebars.min.js
 
