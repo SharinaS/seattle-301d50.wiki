@@ -21,5 +21,6 @@ Display flex with a flex direction wrap - stuff will flow from left to right unt
 `height: 900px <---- lets it flow in columns`
 
 
-## For freshening up on FlexBox: 
+## For Freshening up on FlexBox and Reference: 
 https://flexboxfroggy.com/
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
