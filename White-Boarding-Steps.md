@@ -1,8 +1,8 @@
-Problem Domain
-Inputs and Outputs
-Visualize
-Algorithm
-Pseudocode
-Code
-Test
-Efficiency
+* Problem Domain
+* Inputs and Outputs
+* Visualize
+* Algorithm
+* Pseudocode
+* Code
+* Test
+* Efficiency
