@@ -8,18 +8,28 @@ dot sort is a built in method, so it uses the most efficient way possible to sor
 
 ## Words
 `arr.sort((a, b) => {`
+
   `if(a < B0{`
+
     `return -1;`
+
   `} else if (b < a){`
+
     `return 1;`
+
   `} else {`
+
     `return 0;`
+
   `}`
+
 `});`
 
 ## Ternary for words
 `arr.sort((a, b) => {`
+
   `a > b ? -1 : 1;`
+
 `});`
 
 
