@@ -1,4 +1,4 @@
-## Behind the hood:
+## Under the Hood:
 dot sort is a built in method, so it uses the most efficient way possible to sort. It sorts numbers based on the first digit of the number, so this doesn't return arrays of numbers in order of actual value. 
 
 ## Numbers
@@ -11,7 +11,7 @@ dot sort is a built in method, so it uses the most efficient way possible to sor
 ## Words
 `arr.sort((a, b) => {`
 
-  `if(a < B0{`
+  `if(a < b {`
 
     `return -1;`
 
