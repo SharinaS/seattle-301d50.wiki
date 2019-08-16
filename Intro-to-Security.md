@@ -1,4 +1,4 @@
-The Speaker was our very own Amanda Iverson, and the topic was 'Intro to Web Security.' 
+These are notes from a Power Hour given by Amanda Iverson, an instructor at Code Fellows, on August 16, and the topic was 'Intro to Web Security.' 
 
 Some of the takeaways from the talk included general information about web security. 
 
