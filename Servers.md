@@ -1,3 +1,14 @@
 user ---> request ---> server ---> Public ---> Server ---> User ---> Response
 
 Front End is the request and the response loop with the server. 
+
+In order for a person to install dependencies:
+`npm install`
+* It looks for package json, and will install all the things in the package json into computer, so person can run the application. 
+* npm stands for node package manager
+
+To start an application
+'npm start'
+* This starts a server on the backend
+* It will show something like "listening on port 3000". This means you have, on your port, files being served. 
+* Ports are like an old fashioned telephone switch board. "If you plug into me, I'll give you the information" 
