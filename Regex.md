@@ -1,6 +1,9 @@
 ## Resource:
 regex101.com
-This site pulls out certain letters and numbers from strings. 
+* This site pulls out certain letters and numbers from strings. 
+
+Another resource of sample regex: 
+* https://codefellows.github.io/code-301-guide/curriculum/class-04/challenges/DEMO.html
 
 Examples:
 * To get all the l's, simply type in: l
