@@ -1,0 +1,44 @@
+## Resource:
+regex101.com
+This site pulls out certain letters and numbers from strings. 
+
+Examples:
+* To get all the l's, simply type in: l
+* If you Add g, it will find all the l's 
+* If you need to find all the words 'and',type in the word. 
+* find a word: [a-z]
+* a word that starts with something: find the spaces, then the letter l, then letters: \sl|w+
+*i means you can have upper case or lower case, whichever one is easier
+
+See quick reference to right of website, or any cheatsheet online. 
+
+## Three Methods: 
+###.test 
+* returns true or false
+* REGEX.test(str)
+
+let regEx = /\sl\w+/gi
+regEx.test(str);
+// returns true
+
+let regEx = /\sl\w+/gi
+
+
+###.match
+* str.match(REGEX)
+* returns an array that matches your regex.
+
+let regEx = /\sl\w+/gi
+str.match(regEx)
+// ['lena, 'like']
+
+
+###.replace
+* str.replace(REGEX, thing to replace it with)
+* Very useful one
+
+let myRegEx = /\s/gi
+string.replace(myRegEx, 'MEOW')
+
+## Example
+let myArr = str.split('');
