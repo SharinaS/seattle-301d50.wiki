@@ -19,5 +19,9 @@ Front End is the request and the response loop with the server.
 * It has many cool libraries to tap into
 * NPM start goes into the package.json in the app files. 
 
+## Console 
+* When working with a local-server the console on the terminal is our friend
+* Console on browser no longer (as) useful
+
 # Resources:
 * In class lecture from Lena Eivy, Code Fellows Code301d50, Summer 2019
