@@ -13,7 +13,7 @@ Examples:
 See quick reference to right of website, or any cheatsheet online. 
 
 ## Three Methods: 
-###.test 
+### .test 
 * returns true or false
 * REGEX.test(str)
 
@@ -24,7 +24,7 @@ regEx.test(str);
 let regEx = /\sl\w+/gi
 
 
-###.match
+### .match
 * str.match(REGEX)
 * returns an array that matches your regex.
 
@@ -33,7 +33,7 @@ str.match(regEx)
 // ['lena, 'like']
 
 
-###.replace
+### .replace
 * str.replace(REGEX, thing to replace it with)
 * Very useful one
 
