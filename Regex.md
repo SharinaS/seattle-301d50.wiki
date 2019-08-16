@@ -29,7 +29,9 @@ let regEx = /\sl\w+/gi
 * returns an array that matches your regex.
 
 let regEx = /\sl\w+/gi
+
 str.match(regEx)
+
 // ['lena, 'like']
 
 
@@ -38,7 +40,11 @@ str.match(regEx)
 * Very useful one
 
 let myRegEx = /\s/gi
+
 string.replace(myRegEx, 'MEOW')
 
 ## Example
 let myArr = str.split('');
+
+## More
+[bB]an(ana)? <--- question mark means, just in case there is an ana at the end of the word, but it might not be. 
