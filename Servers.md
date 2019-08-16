@@ -23,5 +23,13 @@ Front End is the request and the response loop with the server.
 * When working with a local-server the console on the terminal is our friend
 * Console on browser no longer (as) useful
 
+## Each computer has an IP address
+* A computer's IP address + the port, put into the URL of browser, allows us to go to the site the original computer's local port is showing (as long as you're on the local network
+* Ie, 172.16.1.26: 8080
+
+## Accessing the console with Node
+Type in node into console, and this allows you to access a console to work off, for the given project being worked on on the local server. 
+`node`
+
 # Resources:
 * In class lecture from Lena Eivy, Code Fellows Code301d50, Summer 2019
