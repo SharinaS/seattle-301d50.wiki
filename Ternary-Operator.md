@@ -12,6 +12,7 @@ condition ? exprIfTrue : exprIfFalse
 ## Chaining example 
 * For stuff that would go in an if/else statement
 * From MDN
+
 `function example(…) {`
 
     `return condition1 ? value1`
