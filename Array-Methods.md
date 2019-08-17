@@ -36,7 +36,7 @@ arr.slice()
 arr.splice()
 * removes and allows insertion
 * it copies but doesn't modify the original array
-* arr.slice(0,2)
+* arr.splice(0,2)
 * meant to insert and take out --> splice is like DNA - it takes the DNA from the dino and pulls it out and splices it into unicorns
 
 arr.split()
