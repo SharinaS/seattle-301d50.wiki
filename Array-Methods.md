@@ -7,7 +7,7 @@ arr.indexOf()
 * searches the array for a specified item, then returns that item's position.
 * can start at a specified position, otherwise it will start at the beginning of the array
 * will search until the end of the array.
-* -1 is returned if -1 is not found.
+* -1 is returned if item is not found.
 * if the item occurs more than once, the position of only the first item is returned.
 * To search from array end, to array start, use lastIndexOf(). 
 
