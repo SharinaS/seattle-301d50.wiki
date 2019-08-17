@@ -1,9 +1,9 @@
 Handlebars is not HTML, though it looks like HTML! 
 
 ## Resources:
-Learn Handlebars in 10 Minutes
+### Learn Handlebars in 10 Minutes
 * https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes
-Official Documentation
+### Official Documentation
 * http://handlebarsjs.com/
 
 ## Get the CDN:
