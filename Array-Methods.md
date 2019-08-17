@@ -36,8 +36,8 @@ arr.slice()
 
 arr.splice()
 * removes and allows insertion
+* If you know the value you want to remove from an array you can use the splice method.
 * it changes the contents of an array.
-* arr.splice(0,2)
 * meant to insert and take out --> splice is like DNA - it takes the DNA from the dino and pulls it out and splices it into unicorns
 * signature: array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
 
