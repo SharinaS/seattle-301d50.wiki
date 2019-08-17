@@ -1,17 +1,29 @@
+arr.concat()
+* a built in array as a prototype as arrays
+* allows you to combine arrays together. 
+* You can pass in as many as you like to smush arrays
+
+arr.join()
+* opposite from split
+* inserts the argument in between the values
+
+arr.pop()
+* takes the last element off the array and returns it
+
 arr.push()
 * an array method that returns the new length.
 
-arr.unshift()
-* adds the targeted element to the front of the array
-* returns the length of the array.
-* [].unshift(1) returns 1
+arr.reverse()
+* reverses the array
 
 arr.shift()
 * takes the first element and returns that element.
 * this lets us move the element outside the array, so we can use that element. It doesn't delete it. 
 
-arr.pop()
-* takes the last element off the array and returns it
+arr.slice()
+* Returns a shallow copy of a portion of an array 
+* Original array is not modified
+* Can select from begin to end, regarding indexes; end is not included
 
 arr.splice()
 * removes and allows insertion
@@ -19,23 +31,17 @@ arr.splice()
 * arr.slice(0,2)
 * meant to insert and take out --> splice is like DNA - it takes the DNA from the dino and pulls it out and splices it into unicorns
 
-arr.concat()
-* a built in array as a prototype as arrays
-* allows you to combine arrays together. 
-* You can pass in as many as you like to smush arrays
-
 arr.split()
 * splits a string into an array of smaller strings
 * Add into the () whatever you want it to split by
 * ('') split will return all the letters
 * if you want it to target one word in a string, it will leave behind a comma where the word was.
 
-arr.join()
-* opposite from split
-* inserts the argument in between the values
 
-arr.reverse
-* reverses the array
+arr.unshift()
+* adds the targeted element to the front of the array
+* returns the length of the array.
+* [].unshift(1) returns 1
 
 ## Sample Code:
 * https://codefellows.github.io/code-301-guide/curriculum/class-05/challenges/DEMO.html
