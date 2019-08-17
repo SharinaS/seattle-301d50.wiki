@@ -1,5 +1,7 @@
 ## Documentation
 https://api.jquery.com
+## Ajax
+https://learn.jquery.com/ajax/
 
 ## Learning jQuery 
 https://learn.jquery.com/
