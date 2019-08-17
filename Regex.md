@@ -2,10 +2,11 @@
 regex101.com
 * This site pulls out certain letters and numbers from strings. 
 
-Another resource of sample regex: 
+## Sample Code:
 * https://codefellows.github.io/code-301-guide/curriculum/class-04/challenges/DEMO.html
+* https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code-challenges/regex
 
-Examples:
+## Examples:
 * To get all the l's, simply type in: l
 * If you Add g, it will find all the l's 
 * If you need to find all the words 'and',type in the word. 
