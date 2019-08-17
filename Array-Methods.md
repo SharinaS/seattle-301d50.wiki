@@ -37,5 +37,8 @@ arr.join()
 arr.reverse
 * reverses the array
 
-Resources
+## Sample Code:
+* https://codefellows.github.io/code-301-guide/curriculum/class-05/challenges/DEMO.html
+
+## Resources
 * Code Fellows 301 lecture with Nicholas Carginan
