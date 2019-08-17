@@ -1,5 +1,12 @@
 Handlebars is not HTML, though it looks like HTML! 
 
+## Resources:
+Learn Handlebars in 10 Minutes
+* https://tutorialzine.com/2015/01/learn-handlebars-in-10-minutes
+Official Documentation
+* http://handlebarsjs.com/
+
+## Get the CDN:
 Accessed from: https://cdnjs.com/libraries/handlebars.js/... use this min one: 
 https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.1.2/handlebars.min.js
 
