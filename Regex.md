@@ -1,5 +1,5 @@
-## Resource:
-regex101.com
+## Make Regex
+https://regex101.com
 * This site pulls out certain letters and numbers from strings. 
 
 ## Sample Code:
