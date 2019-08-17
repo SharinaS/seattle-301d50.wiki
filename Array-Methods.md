@@ -26,6 +26,7 @@ arr.reverse()
 
 arr.shift()
 * takes the first element and returns that element.
+* the length of the array is changed.
 * this lets us move the element outside the array, so we can use that element. It doesn't delete it. 
 
 arr.slice()
