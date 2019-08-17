@@ -36,9 +36,10 @@ arr.slice()
 
 arr.splice()
 * removes and allows insertion
-* it copies but doesn't modify the original array
+* it changes the contents of an array.
 * arr.splice(0,2)
 * meant to insert and take out --> splice is like DNA - it takes the DNA from the dino and pulls it out and splices it into unicorns
+* signature: array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
 
 arr.split()
 * splits a string into an array of smaller strings
