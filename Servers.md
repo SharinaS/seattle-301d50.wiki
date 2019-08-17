@@ -38,5 +38,8 @@ Type in node into console, and this allows you to access a console to work off, 
 * One of the things that is installed. It's a backend equivalent to live-server. 
 * npm start, on contrast, needs to be updated
 
+## Info about Express
+http://expressjs.com/en/api#app
+
 # Resources:
 * In class lecture from Lena Eivy, Code Fellows Code301d50, Summer 2019
