@@ -1,8 +1,12 @@
-Node is a framework that uses Google's V8 JavaScript engine and libuvu library. It is:
-* event-based (so, everything that happens in Node is a reaction to an event)
-* single-threaded
-* non-blocking
+Node is a framework that uses Google's V8 JavaScript engine and libuvu library. It:
+* is event-based (so, everything that happens in Node is a reaction to an event)
+* is single-threaded
+* is non-blocking
 * asynchronous
+* compiles JS directly to native machine code for the computer to execute.
+* comes with npm - a package manager
+* provides tools to automate the process of developing a modern JS app.
+* allows for running JS on the server.
 
 ## What It's Good For
 * Apps that require real-time interaction
@@ -12,12 +16,6 @@ Node is a framework that uses Google's V8 JavaScript engine and libuvu library. 
 ## Node is Event-Based 
 > ... when a new request comes in (one kind of event) the server will start processing it. If it then encounters a blocking I/O operation, instead of waiting for this to complete, it will register a callback before continuing to process the next event. When the I/O operation has finished (another kind of event), the server will execute the callback and continue working on the original request. 
 - https://www.sitepoint.com/an-introduction-to-node-js/
-
-## Node:
-* Compiles JS directly to native machine code for the computer to execute.
-* Comes with npm - a package manager
-* Provides tools to automate the process of developing a modern JS app.
-* Allows for running JS on the server.
 
 ## Compatibility Issues
 * None to worry about
