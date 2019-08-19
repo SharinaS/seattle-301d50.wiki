@@ -12,22 +12,17 @@ An ajax API
 
 # Basics
 * Make a request by invoking a method on the `request` object, 
-* Send the request with `.then()`, `.end()` or `await()`
 * You can pass an HTTP method with a string: `request('GET', '/search').then(success, failure);`
 * You can use absolute URLs (absolute URLs in web browsers only work if the server implements CORS... but I'm not sure what this means yet)
 * Can use DELETE, HEAD, PATCH, POST, and PUT requests
 
-## Set Header Fields
+# Methods to Consider
+## .then(), .end() or await()
+* Send the request 
+
+## .set()
+* Set header fields
 * Invoke .set() with a field name and a value
-`request`
-
-   `.get('/search')`
-
-   `.set('API-Key', 'foobar')`
-
-   `.set('Accept', 'application/json')`
-
-   `.then(callback);`
 
 ## .query() method
 * .query() method accepts objects
