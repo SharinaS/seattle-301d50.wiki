@@ -21,17 +21,19 @@ An ajax API
 * Send the request 
 
 ## .set()
+* Useful for setting the content type
 * Set header fields
 * Invoke .set() with a field name and a value
+
+* .accept()
+* Allows one to set the `Accept` header via a shorthand
+* References `request.types` too, which works with extension suffix form (ie, 'json')
 
 ## .query() method
 * .query() method accepts objects
 * When used with GET, it forms a query-string
 * Can use for HEAD requests
 
-## .set() method
-* Useful for setting the content type
-
-## retry() method
+## .retry() method
 * For retrying methods... this can be done automatically
 * Be careful with this - you don't want multiple requests causing issues, like duplicate purchases
