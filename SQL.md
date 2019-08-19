@@ -18,7 +18,7 @@
 * Tables represented as two-dimensional structures (rows and columns)
 * If one table has one set in information, there is often related tables with related data within the database.
 
-# SQL queries
+# SQL Queries
 * A statement which declares what data is being looked for
 * Written with SELECT statements
 * Syntax: SELECT column_name (, another_column, yet_another_column) FROM mytable_name
