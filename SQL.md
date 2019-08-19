@@ -9,7 +9,10 @@
 * Microsoft SQL
 
 # Resources
+* cheatsheet - http://www.cheat-sheets.org/sites/sql.su/
 * interactive exercises to learn SQL - https://sqlbolt.com/
+* practice writing queries - https://www.w3schools.com/sql/trysql.asp?filename=trysql_select_all 
+* primer on SQL to download - https://openlibra.com/en/book/a-primer-on-sql-3rd-edition
 
 # What is a relational database
 * Tables represented as two-dimensional structures (rows and columns)
