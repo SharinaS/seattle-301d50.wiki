@@ -61,6 +61,3 @@
 * Syntax: ALTER TABLE mytable DROP column_to_be_deleted;
 ### Rename Table
 * Syntax: ALTER TABLE mytable RENAME TO new_table_name;
-
-
-13-18
