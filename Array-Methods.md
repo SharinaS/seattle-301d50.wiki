@@ -53,6 +53,29 @@ arr.unshift()
 * returns the length of the array.
 * [].unshift(1) returns 1
 
+arr.map()
+* It does nothing to the original array, and creates a brand new array
+* Takes in two parameters, with index being optional - value and index
+* store it in a variable as a way to create the array.
+* const square = nums.map(number => { return number * number; })
+* const addOne = nums.map(value => { return value + 1; })
+
+Another way of writing a for loop which produces index:
+for(let index in nums){
+nums[index]= nums[index] * nums[index]
+}
+
+Another way of writing a for loop which doesn't change the array, which produces the value:
+for(let value of nums){
+value = value* value;
+console.log('!!!', value)
+}
+
+Another way of wriing a for loop - it acts on each thing in the array, and doesn't act on the original array
+nums.forEeach(number => {
+console.log(number * number);
+})
+
 ## Sample Code:
 * https://codefellows.github.io/code-301-guide/curriculum/class-05/challenges/DEMO.html
 
