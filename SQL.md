@@ -57,6 +57,7 @@
 * Syntax: CREATE TABLE IF NOT EXISTS mytable (column DataType TableConstraint DEFAULT default_value, another_column DataType TableConstraint DEFAULT default_value, …);
 * Make sure to look up Data types and constraints for databases, such as from: https://sqlbolt.com/lesson/creating_tables
 
+### Example of creating a table with various columns:
 
 city_explorer=# CREATE TABLE test (
 
@@ -67,6 +68,14 @@ city_explorer(# name TEXT,
 city_explorer(# coolness IN,
 
 city_explorer(# nickname VARCHAR(255) <---- we save memory in bytes. If we know our stuff is small, we store stuff with less than 256.
+
+city_explorer(# );
+
+city_explorer=# INSERT INTO test (name, coolness, nickname) VALUES ('nicholas', 9, 'teacherguy');
+
+... or...
+city_explorer=# INSERT into test (name) VALUES ('Sharina');
+
 
 ## Alter tables with ALTER TABLE
 * Allows you to add, remove, or change columns and table constraints
