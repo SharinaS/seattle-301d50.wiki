@@ -25,3 +25,9 @@ If there's an object....
 ### Creates an array of arrays where each key value pair is an array
 
 `Object.entries(luke);` <---- can do an object.entries within object.entries to make a nested for loop
+
+`for (let [key, value] of Object.entries(object1)) {`
+
+  `console.log(`${key}: ${value}`);`
+
+`}`
