@@ -31,6 +31,7 @@
 * Can use operators, like standard numerical operators like =, BETWEEN... AND..., NOT BETWEEN... AND, IN(...), NOT IN(...)
 * More operators to use: LIKE, NOT LIKE, % (match a sequence of z or more characters, and only used with LIKE or NOT LIKE), - (used anywhere in a string to match a single character (use with LIKE or NOT LIKE only), IN (...) to check if a string is in a list, NOT IN (...) to check for if a string is not in a list
 * Example: SELECT title, director FROM movies WHERE title LIKE "Toy Story%";
+* SELECT * FROM locations WHERE search_query='boston';
 
 ### Use the DISTINCT keyword to discard rows that have a duplicate column value
 * Syntax: SELECT DISTINCT column FROM myTable WHERE condition(s);
@@ -55,6 +56,17 @@
 ## Create a new database table with CREATE TABLE
 * Syntax: CREATE TABLE IF NOT EXISTS mytable (column DataType TableConstraint DEFAULT default_value, another_column DataType TableConstraint DEFAULT default_value, …);
 * Make sure to look up Data types and constraints for databases, such as from: https://sqlbolt.com/lesson/creating_tables
+
+
+city_explorer=# CREATE TABLE test (
+
+city_explorer(# id SERIAL PRIMARY KEY, <--- this says the first id is going to be 1, and it will increment for every line. Primary key means this column is the front of the table; it's the important thing in the table. 
+
+city_explorer(# name TEXT, 
+
+city_explorer(# coolness IN,
+
+city_explorer(# nickname VARCHAR(255) <---- we save memory in bytes. If we know our stuff is small, we store stuff with less than 256.
 
 ## Alter tables with ALTER TABLE
 * Allows you to add, remove, or change columns and table constraints
