@@ -7,6 +7,7 @@
 7. Hit Connect
 8. Enable automatic deployment
 9. Scroll down and hit Diploy automatic 
+10. Deploy branch
 10. Hit view
 11. Will see Cannot Get / on page
 12. Type in at end of URL, the page name, like /location.
