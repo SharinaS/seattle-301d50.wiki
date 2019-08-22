@@ -1,6 +1,7 @@
 ## arr.filter()
 * Iterates over an array
 * literally filters things out
+* resource: https://codefellows.github.io/code-301-guide/curriculum/class-08/challenges/
 
 
 let arr = [ 1,2,3,4,5,6,7];
