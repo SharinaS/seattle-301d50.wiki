@@ -12,6 +12,6 @@ When a length is assigned to something (that has length) which doesn’t make se
 ## Type Errors
 Occurs when the data types (string, number, object…) being used aren’t compatible with the how you’re trying to access them. Such as, when trying to access a method for an object, but the obect hasn’t been declared yet.
 
-### Resources
+# Resources
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
 https://codeburst.io/javascript-error-messages-debugging-d23f84f0ae7c
