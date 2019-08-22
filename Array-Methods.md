@@ -1,3 +1,31 @@
+arr.filter()
+* Iterates over an array
+* literally filters things out
+
+
+let arr = [ 1,2,3,4,5,6,7];
+
+let newArr = arr.filter(value => { return value % 2 === 0 }); // we get just even numbers as an array!
+
+***
+
+let arr = ['Julie', 'Jack', 'Lena', 'Peter']
+
+const letterJ = students.filter(value => { if(value.split[0] === 'J') { return true } });
+
+***
+
+let myStudents = [ JS object with key value pairs with name:  and gender: ]
+
+let maleStudent = myStudents.filter(person => { return person.gender === 'male' })
+***
+let charactersFive = myStudents.filter(person => { return person.name.length === 5; })
+
+let charactersFive = myStudents.filter(person => { if(person.name.length === 5) { return true; })
+
+let charactersFive = myStudents.filter ( person => person.name.length === 5 )
+
+
 arr.concat()
 * a built in array as a prototype as arrays
 * allows you to combine arrays together. 
