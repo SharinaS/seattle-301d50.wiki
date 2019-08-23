@@ -1,3 +1,11 @@
+## arr.reduce()
+* It will iterate over array
+* It has answer-so-far, aka the accumulator, value (current value), index, initial value (starting value of the answer-so-far). 
+* Returns the last value of the accumulator. 
+* It can add everything together, or even reshape the data by turning arrays into objects. 
+* We are changing the data, not chopping it. 
+* Make sure to use bracket notation to help create the key value pair when working with JS objects.
+
 ## arr.filter()
 * Iterates over an array
 * literally filters things out
