@@ -6,6 +6,18 @@
 * We are changing the data, not chopping it. 
 * Make sure to use bracket notation to help create the key value pair when working with JS objects.
 
+CHALLENGE: FIND THE SHORTEST STRING = <br>
+
+`const strings = ['abc', 'bc', 'eigi', 'h', 'eklsie'];`
+
+`let shortest = strings.reduce((answerSoFar, string, idx) => {`
+  `if value.length < answersoFar.length{`
+    `answerSoFar = value;`
+  `} `
+  `return answerSoFar;`
+`}, );`
+`console.log(shortest);`
+
 ## arr.filter()
 * Iterates over an array
 * literally filters things out
