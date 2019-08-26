@@ -13,31 +13,31 @@ Within server.js, we create, within app.get('/'...), a variable. Then, we go int
 
 ## Iterate over an array value: 
 Within the server.js file, within the app.get code block, we write the array, in this case, called people. Within the ejs file, we write an unordered list, like this:
-<ul>
+`<ul>`
 
-  <% for(var person of people) { %>
+  `<% for(var person of people) { %>`
 
-  <li><%= person.name %></li>
+  `<li><%= person.name %></li>`
 
-  <% } %>
+  `<% } %>`
 
-</ul>
+`</ul>`
 
 ## Use If/Else Statement
 Referring to an array that is written in the server.js file called people, we can write an if/else statement in the index.ejs file. 
 
- <ul>
+` <ul>`
 
-  <% for(var person of people) { %>
+  `<% for(var person of people) { %>`
 
-    <% if(person.name === 'dave') { %>
+    `<% if(person.name === 'dave') { %>`
     
-    <li>This is definitely <%= person.name %>!!!</li>
+    `<li>This is definitely <%= person.name %>!!!</li>`
 
-    <<% } else { %>
+    `<<% } else { %>`
 
-    <li>This is definitely not dave!!! This is <%= person.name</li>
+    `<li>This is definitely not dave!!! This is <%= person.name</li>`
 
-    <% } %>
-  <% } %>
- </ul>
+    `<% } %>`
+  `<% } %>`
+ `</ul>`
