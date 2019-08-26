@@ -1,5 +1,4 @@
 ## Resources:
-* 
 * Simple tutorial and setup -- https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
 * Instructions and documentation -- https://scotch.io/tutorials/use-ejs-to-template-your-node-application
 * Source code for EJS tutorial -- https://github.com/scotch-io/node-ejs
