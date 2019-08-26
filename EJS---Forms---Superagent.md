@@ -15,6 +15,9 @@
       response.render('pages/index');
     }
 
+    function searchForBook(request, response){
+      response.render('request.body');
+
     app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
 
 # Index.EJS File
@@ -28,9 +31,14 @@
     <form action="book-search" method = "POST>
       <fieldset>
         <legend> Search by Title or Author</legend>
-        <label for="title">
+        <label for="whichSearch">
           <span>Title</span>
-          <input type="radio" name="title">
+          <input type="radio" name="whichSearch" value='title">
+        </label>
+
+        <label for="whichSearch">
+          <span>Author</span>
+          <input type="radio" name="whichSearch" value="author">
         </label>
 
 
