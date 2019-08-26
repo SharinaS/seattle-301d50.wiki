@@ -25,7 +25,8 @@ Within the server.js file, within the app.get code block, we write the array, in
 
 ## Use If/Else Statement
 Referring to an array that is written in the server.js file called people, we can write an if/else statement in the index.ejs file. 
-<ul>
+
+ <ul>
 
   <% for(var person of people) { %>
 
@@ -39,4 +40,4 @@ Referring to an array that is written in the server.js file called people, we ca
 
     <% } %>
   <% } %>
-</ul>
+ </ul>
