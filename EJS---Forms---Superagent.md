@@ -20,6 +20,7 @@
       // .search is the name of the input
       // [0] is the first thing which was the radio buttons 
       // console.log(request.body.search[0]
+
       response.render('request.body');  // query taken in from front end
       const url = `https://www.googleapis.com/books/v1/volumes?q=`
       if('title'){
