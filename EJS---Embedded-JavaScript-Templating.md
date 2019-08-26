@@ -2,6 +2,7 @@
 * Simple tutorial and setup -- https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
 * Instructions and documentation -- https://scotch.io/tutorials/use-ejs-to-template-your-node-application
 * Source code for EJS tutorial -- https://github.com/scotch-io/node-ejs
+* Making Partials -- https://medium.com/@henslejoseph/ejs-partials-f6f102cb7433
 
 # EJS Basics
 ## About EJS
@@ -51,8 +52,29 @@ Referring to an array that is written in the server.js file called people, we ca
 
 # EJS Partials
 ## Why to Use Partials and What's Going On
-Partials are used when you want to use the same HTML over and again in multiple views. A collection of code is defined in a file, and then used wherever you need it. 
-## What code to use in partials
-* 
+Partials are used when you want to use the same HTML over and again in multiple views. A collection of code is defined in a file, and then used wherever you need it.
+* Headers
+* footers
+* Nav bars
+
+## The Overview of making partials
+* Create a file for just the HTML for the specific portion of the page you wish to work on, such as the nav bar. 
+* Do the same for any other section that can be repeated across the website, such as the footer
+* The extension for these files will be .ejs. For example, navbar.ejs
+* Now, that navbar.ejs partial is defined.
+* Any partial is used in the home.ejs and post.ejs templates.
+
+## The Syntax for making Partials
+* Any JS or non-HTML syntax is included in templates surrounded by <% %> delimiters
+* Wherever you want to add a partial, use <%- include(PARTIAL_FILE)%>
+* Example: within views/home.ejs file, one can write the following: 
+
+    <body>
+        <div class="container">
+            <%- include('partials/navbar') %>
+            <div class="jumbotron">
+                <h1>All about Node</h1>
+                <p class="lead">Check out our articles below!</p>
+            </div>
 
 
