@@ -31,14 +31,14 @@
     <form action="book-search" method = "POST>
       <fieldset>
         <legend> Search by Title or Author</legend>
-        <label for="whichSearch">
+        <label for="search"> // values get stored in the array because of linked 'search'
           <span>Title</span>
-          <input type="radio" name="whichSearch" value='title">
+          <input type="radio" name="search" value="title">
         </label>
 
-        <label for="whichSearch">
+        <label for="search">
           <span>Author</span>
-          <input type="radio" name="whichSearch" value="author">
+          <input type="radio" name="search" value="author">
         </label>
 
 
