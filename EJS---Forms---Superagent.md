@@ -3,7 +3,8 @@
     const express = require('express');
     const superagent = require('superagent');
     const app = express();
-    app. set ('view engine', 'ejs');
+    app.set ('view engine', 'ejs');
+    app.use(express.static('./public'))  <---- css is static
     app.use(express.urlencoded({extended: true}));
     const PORT = process.env.PORT || 3000;
     app.get('/, newSearch);
@@ -58,6 +59,16 @@
           <input type="radio" name="search" value="author">
         </label>
 
+# style.css
+    form {
+      background: blue;
+    }
+
 # Files that exist in this sample project:
 * server.js
 * index.ejs
+
+# Public folder
+* Everything else is secure and locked down behind firewalls (so you can't steal the server.js file, for example.
+* It is not visible to the public as a folder, but the contents are exposed to the public
+* If you have style.css outside of the public folder, your app won't be able to access it. As long as it's inside the public folder, it's accessible. 
