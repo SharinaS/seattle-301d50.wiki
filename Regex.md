@@ -47,6 +47,9 @@ let myRegEx = /\s/gi
 
 string.replace(myRegEx, 'MEOW')
 
+### .test
+* returns true or false
+
 ## Example
 let myArr = str.split('');
 
@@ -55,4 +58,27 @@ let myArr = str.split('');
 
 # Regex Part 2
 * Security, such as a bank pin, can uses regex
-    /\d{4}-\d{3}/  <--- requires 4 digits, followed by 3 digits
+    
+    /\d{4}-\d{3}/gm  <--- requires 4 digits, followed by 3 digits
+* match either 2-3 numbers in the second part:
+
+    /\d{4}-\d{3}/gm 
+
+## Examples
+    //CHALLENGE: RETURN TRUE IF A USER ENTERS THE BIRTHDAY IN THE CORRECT FORMAT. (XX/XX/XXXX)
+    const birth = '12/12/1989'
+    const regex = /\d{2}\/\d{2}\/\d{4}/gi
+    regex.test(birth);
+
+    // CHALLENGE: USING THE SAME INPUT ALSO RETURN TRUE, IF THEY ENTER (XX/XX/XX)
+
+    // CHALLENGE: RETURN AN ARRAY OF THE WORDS THAT CONTAIN THE WORD 'IT' FROM THE BELOW string
+    const str = 'I hit a big bug when I sit on it but it was not hit it was bit';
+    const regex = /\w*it\w*/gi
+    console.log(str.match(regex))
+
+    // CHALLENGE: REMOVE THE FIRST LETTER FROM EACH WORD IN THE FOLLOWING EXCEPT FOR THE FRIST WORD
+
+    const newStr = 'I am a string and I have a lot to say but mostly I just fill up space.'
+    const regex = /\s\w/gi
+    newStr.replace(regex, ' ');
