@@ -1,0 +1,15 @@
+'use strict';
+
+const express = require('express');
+
+const app = express();
+
+// Middleware
+
+// app.use tells express to use the function passed in the middle of routes
+
+**app.use(express.static('./public'));** <---------- allows us to navigate to this folder. Is there a homeroute, we ask? nope. Is there any middleware? Yes! There is an index.html waiting for you, it says. Express.static therefore directs you to the public folder; if there is an index, it gives you the index. Additionally, it makes other files, like images, css, frontend javascript, etc, available. 
+
+const PORT = process.env.PORT;
+
+app.listen(PORT, () => console.log(`app is up on PORT number %{PORT}`));
