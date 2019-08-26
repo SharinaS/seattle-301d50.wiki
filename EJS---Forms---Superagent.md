@@ -36,7 +36,7 @@
 
     app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
 
-# Index.EJS File
+# Index.ejs File
     <!DOCTYPE html>
     <html lang="en">
     <head>
