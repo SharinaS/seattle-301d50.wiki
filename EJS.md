@@ -6,7 +6,7 @@ const app = express();
 
 app.set('view engine', 'ejs) // Sets the default view engine (used to render html) to be ejs. Dynamic viewing of files occurs with the view engine. 
 
-// when using ejs, all files need to live in a "views" folder
+**// when using ejs, all files need to live in a "views" folder**
 
 app.get('/', (request, response) => { 
 
@@ -43,6 +43,3 @@ app.listen(PORT, () => console.log(`listening on ${PORT}`));
 # Other folders besides server.js
 * There's an index.ejs file, that has a <a href='/list"> and other HTML code.  It's pure html! You can use html for all files that have to be sent to the frontend. Makes it consistent. 
 * There's a list.ejs file and a quantities.ejs file. 
-
-# [Object object]
-* 
