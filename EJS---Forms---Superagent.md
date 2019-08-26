@@ -25,3 +25,21 @@ app.get('/, newSearch);
 
 
 app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
+
+# Index.EJS File
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset = "UTF=8">
+      <meta name="viewport" ....
+    ....
+    <body>
+    <form action="book-search" method = "POST>
+      <fieldset>
+        <legend> Search by Title or Author</legend>
+        <label for="title">
+          <span>Title</span>
+          <input type="radio" name="title">
+        </label>
+
+
