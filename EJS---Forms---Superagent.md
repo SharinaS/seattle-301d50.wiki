@@ -41,4 +41,6 @@
           <input type="radio" name="search" value="author">
         </label>
 
-
+# Files that exist in this sample project:
+* server.js
+* index.ejs
