@@ -57,12 +57,13 @@ let myArr = str.split('');
 [bB]an(ana)? <--- question mark means, just in case there is an ana at the end of the word, but it might not be. 
 
 # Regex Part 2
-* Security, such as a bank pin, can uses regex
+* Security, such as a bank pin, can uses regex. For example, xxxx-xxx
     
     /\d{4}-\d{3}/gm  <--- requires 4 digits, followed by 3 digits
-* match either 2-3 numbers in the second part:
 
-    /\d{4}-\d{3}/gm 
+* match either 2-3 numbers in the second part of the pretend bank pin: xxxx-xx or xxxx-xx
+
+    /\d{4}-\d{2,3}/gm 
 
 ## Examples
     //CHALLENGE: RETURN TRUE IF A USER ENTERS THE BIRTHDAY IN THE CORRECT FORMAT. (XX/XX/XXXX)
