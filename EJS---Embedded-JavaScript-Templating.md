@@ -28,17 +28,17 @@ Referring to an array that is written in the server.js file called people, we ca
 
 ` <ul>`
 
-  `<% for(var person of people) { %>`
+  <% for(var person of people) { %>
 
-    `<% if(person.name === 'dave') { %>`
+    <% if(person.name === 'dave') { %>
     
-    `<li>This is definitely <%= person.name %>!!!</li>`
+    <li>This is definitely <%= person.name %>!!!</li>
 
-    `<<% } else { %>`
+    <% } else { %>
 
-    `<li>This is definitely not dave!!! This is <%= person.name</li>`
+    <li>This is definitely not dave!!! This is <%= person.name</li>
 
-    `<% } %>`
+    <% } %>
 
   `<% } %>`
 
