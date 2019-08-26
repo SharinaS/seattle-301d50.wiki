@@ -26,6 +26,13 @@ const PORT = process.env.PORT;
 
 app.listen(PORT, () => console.log(`app is up on PORT number %{PORT}`));
 
+# Files used to make the code worked above:
+* server.js <------ where the meat and potato are (sample code above)
+* thanks.html
+* index.html <---- has a body, form. The form has labels, input types, more labels. Has the <form action="/contact" method="post">, which is how we visit the url. A form needs two things to talk to a server - action and method. Method is where you describe the HTTP method. Action tells you where to go. 
+
+
+
 # Forms
 * Forms are meant to talk to the server. 
 * There are 5 types of routes that can hit the server
