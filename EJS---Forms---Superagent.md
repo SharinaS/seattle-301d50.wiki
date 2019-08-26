@@ -18,11 +18,10 @@ app.get('/, newSearch);
 
 
 **// Route Handlers**
-function newSearch() (request, response) {
 
-  response.render('pages/index');
-
-}
+    function newSearch() (request, response) {
+    response.render('pages/index');
+    }
 
 
 app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
