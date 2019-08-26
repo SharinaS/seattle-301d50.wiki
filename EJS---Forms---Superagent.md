@@ -67,6 +67,7 @@
 # Files that exist in this sample project:
 * server.js
 * index.ejs
+* style.css
 
 # Public folder
 * Everything else is secure and locked down behind firewalls (so you can't steal the server.js file, for example.
