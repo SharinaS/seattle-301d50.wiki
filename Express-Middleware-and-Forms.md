@@ -13,3 +13,7 @@ const app = express();
 const PORT = process.env.PORT;
 
 app.listen(PORT, () => console.log(`app is up on PORT number %{PORT}`));
+
+# Forms
+* Forms are meant to talk to the server. 
+* There are 5 types of routes that can hit the server
