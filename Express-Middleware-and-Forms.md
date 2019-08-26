@@ -10,6 +10,8 @@ const app = express();
 
 **app.use(express.static('./public'));** <---------- allows us to navigate to this folder. Is there a homeroute, we ask? nope. Is there any middleware? Yes! There is an index.html waiting for you, it says. Express.static therefore directs you to the public folder; if there is an index, it gives you the index. Additionally, it makes other files, like images, css, frontend javascript, etc, available. 
 
+app.use(express.urlencoded({extended true})); // puts form data and stores it in the request body
+
 app.post('/contact', (req, res) => { // only way to get through this is to go through a POST.
 
 console.log('it worked');
@@ -27,6 +29,7 @@ app.listen(PORT, () => console.log(`app is up on PORT number %{PORT}`));
 # Forms
 * Forms are meant to talk to the server. 
 * There are 5 types of routes that can hit the server
+* To read data from a form, we need another bit of middleware. app.use tells it to use middleware, and we're going to use express.urlencoded.
 
 # GET
 * A URL request
