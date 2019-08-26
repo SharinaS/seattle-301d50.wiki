@@ -52,3 +52,7 @@ let myArr = str.split('');
 
 ## More
 [bB]an(ana)? <--- question mark means, just in case there is an ana at the end of the word, but it might not be. 
+
+# Regex Part 2
+* Security, such as a bank pin, can uses regex
+    /\d{4}-\d{3}/  <--- requires 4 digits, followed by 3 digits
