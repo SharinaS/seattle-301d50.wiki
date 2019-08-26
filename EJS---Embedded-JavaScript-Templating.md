@@ -1,6 +1,11 @@
 ## Resources:
-* https://ejs.co/
-* https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
+* 
+* Simple tutorial and setup -- https://www.youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt
+* Instructions and documentation -- https://scotch.io/tutorials/use-ejs-to-template-your-node-application
+* Source code for EJS tutorial -- https://github.com/scotch-io/node-ejs
+
+## About EJS
+Allows the programmer to include the parts of the site that repeat with EJS, and pass data to the views. It is for applications that need speedy templating. 
 
 ## Setting up ejs
 npm init -y
