@@ -67,14 +67,6 @@ Partials are used when you want to use the same HTML over and again in multiple 
 ## The Syntax for making Partials
 * Any JS or non-HTML syntax is included in templates surrounded by <% %> delimiters
 * Wherever you want to add a partial, use <%- include(PARTIAL_FILE)%>
-* Example: within views/home.ejs file, one can write the following: 
-
-    <body>
-        <div class="container">
-            <%- include('partials/navbar') %>
-            <div class="jumbotron">
-                <h1>All about Node</h1>
-                <p class="lead">Check out our articles below!</p>
-            </div>
+* Example: within views/home.ejs file, one can write the following: `<%- include('partials/navbar') %>`
 
 
