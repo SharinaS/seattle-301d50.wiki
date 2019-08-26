@@ -20,7 +20,7 @@ app.get('/, newSearch);
 **// Route Handlers**
 
     function newSearch() (request, response) {
-    response.render('pages/index');
+      response.render('pages/index');
     }
 
 
