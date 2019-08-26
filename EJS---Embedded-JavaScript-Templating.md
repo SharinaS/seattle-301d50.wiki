@@ -28,7 +28,7 @@ Referring to an array that is written in the server.js file called people, we ca
 
 ` <ul>`
 
-  <% for(var person of people) { %>
+  `<% for(var person of people) { %>`
 
     <% if(person.name === 'dave') { %>
     
