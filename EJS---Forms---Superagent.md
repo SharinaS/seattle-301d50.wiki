@@ -1,30 +1,21 @@
 # server.js File
-'use strict'
+    'use strict'
+    const express = require('express');
+    const superagent = require('superagent');
+    const app = express();
+    app. set ('view engine', 'ejs');
+    app.use(express.urlencoded({extended: true}));
+    const PORT = process.env.PORT || 3000;
+    app.get('/, newSearch);
+    app.post('/book-search', searchForBook) // want to take form submission, and make a google request to Google books. 
 
-const express = require('express');
-
-const superagent = require('superagent');
-
-const app = express();
-
-app. set ('view engine', 'ejs');
-
-app.use(express.urlencoded({extended: true}));
-
-const PORT = process.env.PORT || 3000;
-
-app.get('/, newSearch);
-
-
-
-**// Route Handlers**
+    // Route Handlers
 
     function newSearch() (request, response) {
       response.render('pages/index');
     }
 
-
-app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
+    app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
 
 # Index.EJS File
     <!DOCTYPE html>
