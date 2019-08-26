@@ -16,7 +16,23 @@
     }
 
     function searchForBook(request, response){
-      response.render('request.body');
+      //request.body comes from the form from ejs
+      // .search is the name of the input
+      // [0] is the first thing which was the radio buttons 
+      // console.log(request.body.search[0]
+      response.render('request.body');  // query taken in from front end
+      const url = `https://www.googleapis.com/books/v1/volumes?q=`
+      if('title'){
+        const query = `+intitle:${'dune'}`
+        url = url + query;
+    } else {
+      const query = `+inauthor:${'frank herbert'}`
+    }
+
+    superagent.get(url).then(result => {
+      console.log(result.body);
+      response.send(result.body);
+    });
 
     app.listen(PORT, () => console.log(`up on PORT ${PORT}`));
 
