@@ -53,7 +53,7 @@ Referring to an array that is written in the server.js file called people, we ca
 # EJS Partials
 ## Why to Use Partials and What's Going On
 Partials are used when you want to use the same HTML over and again in multiple views. A collection of code is defined in a file, and then used wherever you need it.
-* Headers
+* Reusable text that stays static
 * footers
 * Nav bars
 
@@ -67,6 +67,9 @@ Partials are used when you want to use the same HTML over and again in multiple 
 ## The Syntax for making Partials
 * Any JS or non-HTML syntax is included in templates surrounded by <% %> delimiters
 * Wherever you want to add a partial, use <%- include(PARTIAL_FILE)%>
-* Example: within views/home.ejs file, one can write the following: `<%- include('partials/navbar') %>`
+* Example: within views/home.ejs file, one can write the following wherever you want a navbar: `<%- include('partials/navbar') %>`
+* Note the single dash after the percent sign. The above snippit says, go to the directory partials, and look for the navbar file. 
+* Within the navbar file, with extension of .ejs, we can write HTML! 
+* Now, that navbar.ejs file can be used over and over in various places. 
 
 
