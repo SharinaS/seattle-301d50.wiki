@@ -1,12 +1,12 @@
-## Make Regex
+# Make Regex
 https://regex101.com
 * This site pulls out certain letters and numbers from strings. 
 
-## Sample Code:
+# Sample Code:
 * https://codefellows.github.io/code-301-guide/curriculum/class-04/challenges/DEMO.html
 * https://github.com/SharinaS/data-structures-and-algorithms/tree/master/code-challenges/regex
 
-## Examples:
+# Notes
 * To get all the l's, simply type in: l
 * If you Add g, it will find all the l's 
 * If you need to find all the words 'and',type in the word. 
@@ -46,6 +46,20 @@ str.match(regEx)
 let myRegEx = /\s/gi
 
 string.replace(myRegEx, 'MEOW')
+
+# Cheat Sheet
+* \w - any word character
+* \s - any space
+* \S - any non-white space
+* \d - any digit 0-9
+* \D - any non-digit
+* a* - 0 or more of a 
+* a+ - one or more of a
+* a? - might have an a
+* a{3} - exactly 3 a's
+* a{3,} - three or more a's
+* a{3,6} - between 3 and 6 a's
+* [a-r] - any character that is a to r
 
 # Examples
 let myArr = str.split('');
