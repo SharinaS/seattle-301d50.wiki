@@ -35,7 +35,7 @@ Referring to an array that is written in the server.js file called people, we ca
 
     <<% } else { %>
 
-    <li>This is definitely not <%= person.name %>!!! This is <%= person.name</li>
+    <li>This is definitely not dave!!! This is <%= person.name</li>
 
     <% } %>
   <% } %>
