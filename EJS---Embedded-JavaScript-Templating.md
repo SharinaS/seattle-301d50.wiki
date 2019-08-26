@@ -5,7 +5,7 @@
 * Source code for EJS tutorial -- https://github.com/scotch-io/node-ejs
 
 ## About EJS
-Allows the programmer to include the parts of the site that repeat with EJS, and pass data to the views. It is for applications that need speedy templating. 
+Allows the programmer to include the parts of the site that repeat with EJS, and pass data to the views. It is for applications that need speedy templating. It integrates with Express. In otherwords, it allows the developer to build the HTML page with plain JavaScript. It compiles and renders quickly. 
 
 ## Setting up ejs
 npm init -y
