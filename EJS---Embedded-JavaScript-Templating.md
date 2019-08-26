@@ -23,4 +23,20 @@ Within the server.js file, within the app.get code block, we write the array, in
 
 </ul>
 
+## Use If/Else Statement
+Referring to an array that is written in the server.js file called people, we can write an if/else statement in the index.ejs file. 
+<ul>
 
+  <% for(var person of people) { %>
+
+    <% if(person.name === 'dave') { %>
+    
+    <li>This is definitely <%= person.name %>!!!</li>
+
+    <<% } else { %>
+
+    <li>This is definitely not <%= person.name %>!!! This is <%= person.name</li>
+
+    <% } %>
+  <% } %>
+</ul>
