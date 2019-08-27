@@ -6,6 +6,6 @@
 * Company diversity helps social inequality
 
 # Resources
-https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
-https://informationisbeautiful.net/visualizations/diversity-in-tech/
+* https://www.usatoday.com/story/tech/columnist/2015/07/21/why-diversity-matters-your-tech-company/30419871/
+* https://informationisbeautiful.net/visualizations/diversity-in-tech/
 
