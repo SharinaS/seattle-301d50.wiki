@@ -1,7 +1,8 @@
 ## Examples from Class
-    let people = ['Julie', 'Sharina', 'John', 'Sarah', 'James'];
-    //Goal: get all the people to shake everyone else’s hand
 
+### Goal: get all the people to shake everyone else’s hand
+    let people = ['Julie', 'Sharina', 'John', 'Sarah', 'James'];
+    
     for(let i = 0; i<people.length; i++){
       for(let x = 0; x < people.length; x++){
         if(i !== x){
@@ -12,7 +13,7 @@
 
 
 
-// CHALLENGE: which array has the lowest sum?
+### CHALLENGE: which array has the lowest sum?
     let a = [
       [2,4,6,8],
       [1,3,7,9],
