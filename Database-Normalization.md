@@ -29,20 +29,24 @@ The structuring of a database into tables and columns which are organized around
 create database lab14
 ### get into database
 \c lab14
-### hook up .sql file
-Go outside of database: pql -d lab14 -f schema.sql
+### hook up .sql file by going outside of database
+pql -d lab14 -f schema.sql
 ### Go into database
-* psql lab14
-* select * from books;
-* select count(*) from books;
+psql lab14
+
+select * from books;
+
+select count(*) from books;
 ### create a replica of the original database
 create database lab14_normal with template lab14;
 ### Go into that lab
-* \c lab14_normal
-* select count(*) from books
+\c lab14_normal
+
+select count(*) from books
 ### Mess with lab14_normal
-* create table bookshelves (id serial primary key, name varchar(255));
-* \dt 
+create table bookshelves (id serial primary key, name varchar(255));
+
+\dt 
 ### Select unique categories and put into new table 
 insert into bookshelves(name) select distinct bookshelf from books;
 ### Alter the books table to include a field for bookshelf id
