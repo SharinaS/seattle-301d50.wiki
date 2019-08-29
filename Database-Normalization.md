@@ -52,10 +52,21 @@ insert into bookshelves(name) select distinct bookshelf from books;
 ### Alter the books table to include a field for bookshelf id
 alter table books add column bookshelf_id int;
 ### Check column names of table
-\d books
+\d books;
 ### Retrieve primary key on each bookshelf and fill it in the bookshelf id field in the books table, ie, link the books to the bookshelf table
 * update books set bookshelf_id=shelf.id means we are literally creating the shelf id within this query.
+
 update books set bookshelf_id=shelf.id from (select * from bookshelves) as shelf where books.bookshelf = shelf.name;
+### Retrieves the primary key on each bookshelf and fills in the bookshelf id field in the books table
+* In the real world, use dummy data first before doing any deleting.
+
+alter table books drop column bookshelf;
+
+### Set the bookshelf_id as a foreign key of the books table; this will link the two tables together
+alter table books add constraint fk_bookshelves foreign key (bookshelf_id) references bookshelves(id); 
+
+### Checkout the normalization
+\d books
 
 # Resources:
 * Article - https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/
