@@ -52,6 +52,7 @@
 
 ## Delete rows with DELETE
 * Syntax: DELETE FROM myTable WHERE condition;
+* Routes that correspond: .delete
 
 ## Create a new database table with CREATE TABLE
 * Syntax: CREATE TABLE IF NOT EXISTS mytable (column DataType TableConstraint DEFAULT default_value, another_column DataType TableConstraint DEFAULT default_value, …);
