@@ -38,7 +38,7 @@ Colors and backgrounds, text decorations, bullet points, padding all goes in mod
 
 Modules takes care of everthing that’s fun and artsy.  
 
-state.css should contain any styling that changes upon user interaction or state change 
+## state.css should contain any styling that changes upon user interaction or state change 
 
 Apply to hover state, before or after clicking on a link, focus and blur effects 
 
