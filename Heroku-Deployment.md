@@ -22,4 +22,4 @@
 7. Click on 'reveal config vars'
 8. Your postgres url should be there
 9. Add your API variables and keys from your .env
-10. In your terminal: heroku pg:psql -f schema.sql -a HEROKU_APP_NAME
+10. In your terminal, navigate to the folder holding the .sql file, and type in: heroku pg:psql -f FILE_NAME.sql -a HEROKU_APP_NAME
