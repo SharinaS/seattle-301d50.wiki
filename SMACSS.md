@@ -2,7 +2,7 @@
 
 Styling should progress from broadest to most specific 
 
-base.css should contain any general styling on top of what is provided by a reset.css or normalize.css file (these files will be discussed in further detail in lecture) 
+## base.css should contain any general styling on top of what is provided by a reset.css or normalize.css file
 
 Apply to elements such as body and main 
 
