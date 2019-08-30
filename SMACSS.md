@@ -36,7 +36,7 @@ Classes and descendant selectors should primarily be included here
 
 Colors and backgrounds, text decorations, bullet points, padding all goes in modules (everything left over from base and layout).  
 
-## Modules takes care of everthing that’s fun and artsy.  
+Modules takes care of everthing that’s fun and artsy.  
 
 state.css should contain any styling that changes upon user interaction or state change 
 
