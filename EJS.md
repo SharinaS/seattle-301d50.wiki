@@ -2,10 +2,8 @@
 * ejs.co
 
 ## Overview
-
-'use strict'
-
-const express = require('express');
+    'use strict'
+    const express = require('express');
 
 const app = express();
 
