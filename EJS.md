@@ -4,32 +4,24 @@
 ## Overview
     'use strict'
     const express = require('express');
+    const app = express();
+    app.set('view engine', 'ejs) // Sets the default view engine (used to render html) to be ejs. Dynamic viewing of files occurs with the view engine. 
+    
+    // when using ejs, all files need to live in a "views" folder
 
-const app = express();
+    app.get('/', (request, response) => { 
+      response.render('') // this is like the old way of writing 'response.sendFile
+    });
 
-app.set('view engine', 'ejs) // Sets the default view engine (used to render html) to be ejs. Dynamic viewing of files occurs with the view engine. 
+    // create a route for the list file
+    app.get('/list', (request, response) => {
+      let list = ['apples', oranges', 'pears']
+      response.render('list', {myList, list}); 
+    });
 
-**// when using ejs, all files need to live in a "views" folder**
+    app.get('*', (request, response) => response.status(404.send('This route does not exist')); // this is a catch-all route. If we don't have a route listed somewhere above, it will catch it and send a 404.
 
-app.get('/', (request, response) => { 
-
-response.render('') // this is like the old way of writing 'response.sendFile
-
-});
-
-**// create a route for the list file**
-
-app.get('/list', (request, response) => {
-
-let list = ['apples', oranges', 'pears']
-
-response.render('list', {myList, list});
-
-});
-
-app.get('*', (request, response) => response.status(404.send('This route does not exist')); // this is a catch-all route. If we don't have a route listed somewhere above, it will catch it and send a 404.
-
-app.listen(PORT, () => console.log(`listening on ${PORT}`));
+    app.listen(PORT, () => console.log(`listening on ${PORT}`));
 
 # EJS files
 * A server-side templating library. We've used handlebars and jquery on the frontend. This is for the backend. Instead of having a static index.html, we would dynamically build the HTML anytime someone needs it. 
