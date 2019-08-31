@@ -1,3 +1,4 @@
+```
 'use strict';
 
 const express = require('express');
@@ -25,6 +26,7 @@ res.sendFile('./thanks.html', {root: './public'});
 const PORT = process.env.PORT;
 
 app.listen(PORT, () => console.log(`app is up on PORT number %{PORT}`));
+```
 
 # Files used to make the code worked above:
 * server.js <------ where the meat and potato are (sample code above)
