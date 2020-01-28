@@ -31,7 +31,7 @@ Front End is the request and the response loop with the server.
 Type in node into console, and this allows you to access a console to work off, for the given project being worked on on the local server. 
 `node`
 
-## .emv file
+## .env file
 * A secret file. It's in the .ignore file
 
 ## nodemon
