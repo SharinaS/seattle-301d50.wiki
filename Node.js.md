@@ -50,4 +50,5 @@ Node is a framework that uses Google's V8 JavaScript engine and libuvu library. 
 
 
 # Resources
-https://www.sitepoint.com/an-introduction-to-node-js/
+* [Intro to Node.js](https://www.sitepoint.com/an-introduction-to-node-js/)
+* [Node.js Tutorial from Tutorialspoint](https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm)
